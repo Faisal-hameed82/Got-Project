@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Game-page</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#000000">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+</head>
+<body>
+   
+<video id="background-video" muted autoplay loop src="media/video/Forest - 17844.mp4"></video>
+
+<audio src="media/audio/game-of-thrones-theme-song-ringtone-30782.mp3" autoplay loop></audio>
+
+<div class="container-fluid">
+       <div class="row">
+           <div class="col-md-4"> <a href="gamepage.html"><img src="media/images/gof.png" width="150px" height="150px" alt="logo"> </a>
+           </div>
+       
+           <div class="col-md-4"> <h1>Game Of Trones</h1>
+        <!-- <h2 class="choose-player">Choose Your Player</h2> --> </div>
+        <div class="col-md-12" style="margin-left: 350px;margin-top: -50px;">
+        <h8 class="choose-player">Click Player image and then player1 or player2 to confirm your selection</h8>
+    </div>
+
+           <div class="col-md-4"> </div>
+       </div>
+<br>
+
+       
+
+
+<div class="row">
+    <div class="col-md-1">
+
+            <img src="" style="border-radius: 50%; width:90%;" alt="" id="player1img">
+            <button  onclick="player1Selection()" class="btn btn-warning" >Player1</button> 
+    </div>
+    <div class="col-md-10">
+    
+                     <div class="row">
+                         <div class="col-md-1"></div>
+                         
+                        <div class="col-md-2">
+                            <div class="card" >
+                                <input type="checkbox" onclick="choosePlayer(0)" id="p1"><label class="card-img-top" for="p1"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Jon Snow</h2>
+                                    <p class="card-text"></p>
+                                    <button  onclick="btn_vm(0)" class="btn btn-success card-btn_viewMore" >About</button>
+                                </div>  
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="card" >
+                                <input type="checkbox" onclick="choosePlayer(1)" id="p2"><label for="p2"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Tyrian</h2>
+                                    <p class="card-text" ></p>
+                                     <button  onclick="btn_vm(1)" class="btn btn-success card-btn_viewMore" >About</button>
+                                </div>  
+                            </div>
+                        </div>  
+                        <div class="col-md-2">
+                            <div class="card" >
+                                <input type="checkbox" onclick="choosePlayer(2)" id="p3"><label for="p3"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Dynerious</h2>
+                                    <p class="card-text"></p>
+                                     <button  onclick="btn_vm(2)" class="btn btn-success card-btn_viewMore" >About</button>
+                                </div>  
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="card" >
+                                <input type="checkbox" onclick="choosePlayer(3)" id="p4"><label for="p4"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Arya</h2>
+                                    <p class="card-text"></p>
+                                     <button  onclick="btn_vm(3)" class="btn btn-success card-btn_viewMore" >About</button>
+                                </div>  
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="card" >
+                                <input type="checkbox" onclick="choosePlayer(4)" id="p5"><label for="p5"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Sansa</h2>
+                                    <p class="card-text"></p>
+                                     <button  onclick="btn_vm(4)" class="btn btn-success card-btn_viewMore" >About</button>
+                                </div>  
+                            </div>
+                        </div>
+                        <div class="col-md-1">                    
+                        </div>
+                                                                                                                                                                                                                        
+                     </div>
+                     <br>
+                     <div class="row">
+                            <div class="col-md-1"></div>
+                        <div class="col-md-2">
+                            <div class="card">
+                                <input type="checkbox" onclick="choosePlayer(5)" id="p6"><label for="p6"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Jon Stark</h2>
+                                    <p class="card-text" style="display: none;">King in the North</p>
+                                     <button onclick="btn_vm(5)" class="btn btn-success card-btn_viewMore">About</button>
+                                </div>  
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="card ">
+                                <input type="checkbox" onclick="choosePlayer(6)" id="p7"><label for="p7"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Drogo</h2>
+                                    <p class="card-text" style="display: none;">Khal</p>
+                                     <button onclick="btn_vm(6)" class="btn btn-success card-btn_viewMore">About</button>
+                                </div>  
+                            </div>
+                        </div>  
+                        <div class="col-md-2">
+                            <div class="card">
+                                <input type="checkbox" onclick="choosePlayer(7)" id="p8"><label for="p8"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Jaime Lannister</h2>
+                                    <p class="card-text" style="display: none;">Ser,Lord Commander of the Kingsguard,Warden of the East (formerly)</p>
+                                     <button onclick="btn_vm(7)" class="btn btn-success card-btn_viewMore">About</button>
+                                </div>  
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="card">
+                                <input type="checkbox" onclick="choosePlayer(8)" id="p9"><label for="p9"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Cersei Lannister</h2>
+                                    <p class="card-text" style="display: none;">Light of the West,Queen Dowager,Protector of the Realm,Lady of Casterly Rock,Queen Regent</p>
+                                     <button onclick="btn_vm(8)" class="btn btn-success card-btn_viewMore">About</button>
+                                </div>  
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="card">
+                                <input type="checkbox" onclick="choosePlayer(9)" id="p10"> <label for="p10"></label>
+                                <div class="card-body">
+                                    <h2 class="card-title">Jorah Mormont</h2>
+                                    <p class="card-text" style="display: none;">Ser,Lord of Bear Island (stripped)</p>
+                                     <button onclick="btn_vm(9)" class="btn btn-success card-btn_viewMore">About</button>
+                                </div>  
+                            </div>
+                        </div>    
+                        <div class="col-md-1"></div>                                                                                                                                                                                            
+                     </div>
+        
+             
+    </div>
+    <div class="col-md-1">
+           
+            <img src="" style="border-radius: 50%; width:90%;" alt="" id="player2img">
+            <button  onclick="player2Selection()" class="btn btn-warning" >Player2</button> 
+        </div>
+</div>   
+    <br>
+            <button class="btn btn-warning modalBtn" onclick="modalBtn()">Start game</button> 
+   
+    </div>
+
+    <div class="col-md-12">
+        <footer><img src="media/images/gof.png" width="50px" height="100%" alt="logo"> "Copyrights Faisal Hameed (GOT) 2019"</footer>
+        </div>
+   <script src="js/script.js"></script>
+   <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+</body>
+</html>

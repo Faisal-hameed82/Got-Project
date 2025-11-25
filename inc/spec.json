@@ -1,0 +1,5 @@
+{
+    "bootstrap":"4.3.1",
+    "scss":"6.4.1",
+    "scss-compile": "0.1.7"
+}
